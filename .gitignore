@@ -1,0 +1,5 @@
+*.parquet
+*.csv
+*.json
+*.xlsx
+__pycache__/
